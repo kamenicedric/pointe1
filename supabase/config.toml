@@ -1,0 +1,4 @@
+project_id = "hrhmnbutknlluhpdfqsb"
+
+[functions.process-absences]
+verify_jwt = false
